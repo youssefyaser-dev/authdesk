@@ -1,0 +1,1 @@
+{ "name": "authdesk", "version": "1.0.0", "description": "Authentication building blocks on WebCrypto: password hashing, HS256 tokens, TOTP codes, role-based access and a login rate limiter.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8780" }, "license": "MIT" }
